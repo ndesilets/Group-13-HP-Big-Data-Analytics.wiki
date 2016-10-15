@@ -10,7 +10,7 @@ During the first official week meeting that we had at the HP campus, we were for
 
 Most of our group efforts so far have been focused on preparing the Problem Statement document which is due Friday October 14th at noon. After that, each of use will install Oracle 12c on our personal computers. We will be given test data and our goal will be to figure out how to write a toolkit, composed of PL/SQL queries that target a specific table in the database (note sure here, we talked about v$ and x$). This will allow us to gather metrics on the server hardware performance after we run a work heavy query.
 
-**Nic:**
+**Nic:** I had pretty much the same experience as Nathan as we all went to the same meeting and got the same information. We were able to further discuss exactly what our project entails with our clients and got a good understanding of what is expected of us. Our clients also gave us a rundown of their current processes, a little bit of how it works, and what isn't currently working/what we are going to fix. Our goal before our next meeting is to get Oracle 12c installed locally on our machines so that we're ready to dive into it during our next meeting. From there, we will be begin working on further familiarizing ourselves with the database and start developing a toolkit to record metrics on database performance.
 
 **James:**
 
