@@ -4,7 +4,7 @@ The toolkit development process will be version controlled through this GitHub r
 
 ***
 
-**Nic:** 
+**Nic:** Same as last week, Nathan, James, and I generally did the same things at the meeting that we went to. Our goal before attending this meeting was to at least have Oracle Linux 7 installed on a virtual machine so that we would have a development environment to work with. We spent a fair amount of time trying to get Oracle 12c installed onto our machines and have it function correctly. We also discussed how we would gather performance metrics from using our toolkit (one way is to look at the V$ and X$ tables within 12c). By the end of the meeting we were mostly setup and ready to start creating the toolkit for the next meeting. Our goal for the next meeting is to actually start this designing and creating this toolkit. 
 
 ***
 
