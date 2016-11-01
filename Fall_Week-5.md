@@ -4,6 +4,7 @@ On Monday of this week I stayed home due to being ill, but I was able to set asi
 ***
 
 **Nic:** 
+Earlier in the week I worked on the problem statement a little bit to remove some of the technical jargon and make it more generally accessible. I also got a start on the requirements document towards the end of the week. Aside from papers, I finally got Oracle 12c configured properly with Oracle Linux 7. Next week we should be able to start building our toolkit.
 
 ***
 
