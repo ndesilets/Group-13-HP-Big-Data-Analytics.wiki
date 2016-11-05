@@ -9,6 +9,7 @@ Moving forward we will be reading [The Oracle  Optimizer Explain the Explain Pla
 ***
 
 **Nic:** 
+As mentioned earlier, it was difficult to find for all of us to work together on the requirements document which was a pretty big undertaking of it's own due to the complexity of the document. Personally, I was busy with a midterm from another class that coincided with the due date of the requirements document so I was unable to devote a whole lot of time to it. Some progress that I did manage to make this week was to setup a Slack channel for all of us, including our clients, in hopes of being able to establish a better means of communications for when we need a place to all discuss things and collaborate concurrently. Email and texting is generally sufficient but sometimes an instant messaging service is more convenient. I was also able to help a little bit with the requirements document earlier in the week. Going forward, I need to go over the paper that Nathan linked above in order to gain a better understanding of how Oracle 12c sets up execution plans when it receives queries. Knowing this will aid in developing the toolkit that we need to create in order to measure performance of queries.
 
 ***
 
