@@ -7,6 +7,11 @@ This morning I ran into an issue remembering what password I set up for the sys 
 ***
 
 **Nic:** 
+Progress: The primary task for this week was to read Explain the Explain Plan which describes how the database optimizer breaks down and processes queries. This document contains a lot of important information and will prove useful later on when we get to configuring the database to perform more optimally for our given data sets. At our meeting on Wednesday we were all given a script which will generate a data set for us to work with in the future.
+
+Next Week: Our plans for next week will be to continue to read and understand how the database optimizer works. Additionally, we should also become more familiar with all the V$ and X$ tables within the database. These tables are what hold all the information that we will need for generating performance metrics.
+
+Problems: I do not recall running into any significant problems this week.
 
 ***
 
