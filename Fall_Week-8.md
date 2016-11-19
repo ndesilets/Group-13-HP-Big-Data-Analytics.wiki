@@ -6,7 +6,7 @@ More will be posted as the week progresses......
 
 ***
 
-**Nic:** 
+**Nic:** Most of the beginning of the week was spent working on the tech review making sure that it was complete and that all the assignment requirements were appropriately met. Our weekly meeting with our client went well and felt much more productive than past meetings since we weren't bogged down with getting input on yet another writing assignment. We were able to start getting acquainted with the V$ tables in the database and start getting basic metrics such as database time and wall clock time for a particular query. I do not recall running into any significant problems this week. 
 
 ***
 
