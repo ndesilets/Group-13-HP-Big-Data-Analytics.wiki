@@ -6,6 +6,14 @@ Hopefully we will be able to finish through the documents we need to write this 
 ***
 
 **Nic:** 
+Problems:
+Our main problem was just getting a start on the design document since it did not seem to fit our project very well. The IEEE document that we were to base our design document off of had a lot of content and expectations in it for a simple .zip folder of SQL queries for performance monitoring.
+
+Progress:
+We made some progress during our meetings with our client by working with some more of the V$ tables within Oracle 12c. These will come in handy later on when developing the toolkit. 
+
+Plan:
+Our plan for the week is to continue working on the design document. 
 
 ***
 
