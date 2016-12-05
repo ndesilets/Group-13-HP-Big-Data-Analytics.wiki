@@ -1,4 +1,12 @@
 **Nathaniel:**
+Progress: 
+We started focusing on the topic of tracing a query. It is basically a process that documents the processing decisions in a log file. This can be used to generate additional statistics about file I/O and other useful metrics. We were able to get the design document done, but we were not able to get signatures, that will be taken care of Monday of finals week. 
+
+Problems:
+The deign document was pretty difficult to finish. I was having a hard time generating content for some of the design viewpoint sections. It is nice that the design document was the last technical writing assignment for a while.
+
+Plan:
+Moving forward we will be focusing on the progress report and presentation. Since all that we have done is write papers, the paper will likely be pretty boring. In terms of development, I think we are going to focus more on tracing. 
 
 ***
 
