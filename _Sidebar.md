@@ -26,13 +26,13 @@
 
 ***
 
-* [Spring-Week 1](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 1)
-* [Spring-Week 2](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 2)
-* [Spring-Week 3](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 3)
-* [Spring-Week 4](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 4)
-* [Spring-Week 5](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 5)
-* [Spring-Week 6](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 6)
-* [Spring-Week 7](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 7)
-* [Spring-Week 8](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 8)
-* [Spring-Week 9](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 9)
-* [Spring-Week 10](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 10)
+* [Spring-Week 1](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 1)
+* [Spring-Week 2](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 2)
+* [Spring-Week 3](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 3)
+* [Spring-Week 4](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 4)
+* [Spring-Week 5](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 5)
+* [Spring-Week 6](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 6)
+* [Spring-Week 7](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 7)
+* [Spring-Week 8](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 8)
+* [Spring-Week 9](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 9)
+* [Spring-Week 10](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week 10)
