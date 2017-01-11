@@ -9,6 +9,9 @@
 * [Fall-Week 10](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Fall_Week 10)
 
 ***
+*[Winter Break](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter Break)
+
+***
 
 * [Winter-Week 1](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 1)
 * [Winter-Week 2](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Winter_Week 2)
