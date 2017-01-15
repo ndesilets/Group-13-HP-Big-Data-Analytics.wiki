@@ -20,11 +20,26 @@ and possibly:
 
 **Nic:**
 
-**Problems:**
-
 **Progress:**
 
-**Plans:**
+We met twice with our clients during our first week of the term. During our first meeting, we had a discussion on what we all did over the break and presented our findings. We also more formally went over our overall research plan and broke it up into areas that were assigned to each of us (mentioned by Nathaniel above). I was assigned to documenting and creating visual diagrams of the PGA and its relationships with its various subcomponents.
+
+In between our two meeting we all did some beginning research on our respective topics. I was able to document the components within the PGA and identify some internal database parameters that govern them. We each presented our findings during the second meeting. By the end of the second meeting we came up with a list of parameters to focus on that were related to PGA. 
+
+These parameters are:
+- PGA_AGGREGATE_LIMIT 
+- PGA_AGGREGATE_TARGET
+- _PGA_MAX_SIZE
+- _SMM_MAX_SIZE
+- _SMM_PX_MAX_SIZE
+
+**Problems:**
+
+My primary problem with my assigned area was I was at first a little unsure of the exact requirements of what I was supposed to be doing (as in how to create the diagrams and such) after the end of the first meeting. This turned out to be a non-issue after confirming my results with our clients during the second meeting. The main issue now is still the fact that we don’t have much time left to get this all figured out, but at least we have a better idea of what to focus on now.
+
+**Plan:**
+
+The plan now is to further explore the relationship between PGA and its subcomponents and also experiment with the parameters above. I hope to have some material ready for our next meeting detailing how the parameters affect the subcomponents within the PGA and ultimately how they affect performance. 
 
 ***
 
