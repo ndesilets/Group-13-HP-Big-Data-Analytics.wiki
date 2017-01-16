@@ -45,8 +45,17 @@ The plan now is to further explore the relationship between PGA and its subcompo
 
 **James:**
 
-**Problems:**
-
 **Progress:**
+This week we divided up and worked individually on specific pieces of our current research topic. Nathan is focusing on traces which are used to gather diagnostic information, Nic is documenting the PGA and its sub components, and I am researching degree of parallelism.  Degree of parallelism(DOP) is an attribute that can be associated with tables or queries and determines the number of parallel process used. The server we are using is not fully utilizing the parallel potential the server has, so the first step is to investigate if the calculated and used DOPs are correct. I did research into how oracle determines DOP as well as how it affects execution. The DOP directly determines how many parallel process are spun up to execute a query. The smallest DOP of all the objects or tables associated with a query is the DOP used at run time. 
+
+**Problems:**
+The main problem I faced with this topic is that oracle and many experts strongly recommend using an automatic mode for calculating and determining actual DOP used. We are trying to investigate how the DOP is actually calculated to verify that it is correct and for some reason there is not much documentation how the automatic mode works "under the hood" so to speak. Eventually I found a list of factors that go into determining the DOP but no actual algorithm. 
 
 **Plans:**
+Going forward the plan is to experiment with some initialization settings that determine how DOP is calculated and determined. The hope is that I can determine which settings can be adjusted to try and change the degree of parallelism up or down for a query.  Eventually this will help database administrators adjust settings to try and improve run time by increasing or decreasing parallelism.
+
+The settings I am going to start with are
+parallel_degree_policy
+parallel_degree_limit
+parallel_min_time_threshold
+parallel_force_local
