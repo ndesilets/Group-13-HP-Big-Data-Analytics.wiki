@@ -55,7 +55,7 @@ The main problem I faced with this topic is that oracle and many experts strongl
 Going forward the plan is to experiment with some initialization settings that determine how DOP is calculated and determined. The hope is that I can determine which settings can be adjusted to try and change the degree of parallelism up or down for a query.  Eventually this will help database administrators adjust settings to try and improve run time by increasing or decreasing parallelism.
 
 The settings I am going to start with are
-parallel_degree_policy
-parallel_degree_limit
-parallel_min_time_threshold
-parallel_force_local
+* parallel_degree_policy
+* parallel_degree_limit
+* parallel_min_time_threshold
+* parallel_force_local
