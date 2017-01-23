@@ -15,11 +15,21 @@ Going forward I will be writing two scripts, one that will reset the DB paramete
 ***
 
 **Nic:**
-**Problems:**
 
 **Progress:**
 
+This week I was primarily focusing on cleaning up the slides that I had prepared last week. I was tasked with updating them with our newly found information regarding PGA parameters that Nate had found specifically for Oracle 12.1c. I was also adjusting the coloring a little so that the colors of certain elements were more consistent from slide to slide (e.g. if something is colored red on one slide, that same thing should still be red on the next slide). 
+
+Additionally, I started looking into In-Memory Parallel Execution more to get a better idea of how to better set up the database to take advantage of parallel execution without having to resort to swapping to memory (which is a problem at the moment). I was able to find out some parallel execution related parameters that govern whether or not In-Memory Parallel Execution is used. Since I was on that topic I decided to look into other parallel parameters that determine additional parallel execution properties.
+
+**Problems:**
+
+I do not recall encountering any significant problems this week. 
+
+
 **Plans:**
+
+Our plans for next week are primarily to determine how the System Global Area (SGA) works within the database and also how it is used for parallel execution. I will probably get some slides set up detailing the components within SGA.
 
 ***
 
