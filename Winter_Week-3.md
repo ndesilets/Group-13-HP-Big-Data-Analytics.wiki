@@ -1,10 +1,14 @@
-**Nathaniel:**
+**Nathaniel:** 
+This weekend I read through the Oracle whitepaper on In-Memory. Many of the insights and notes that were taken have been placed in our OneNote workbook. 
+
 **Problems:**
+There were no major problems that I encountered this week.
 
 **Progress:**
+Initial research was completed on the topics that will be the focus of experimentation during week 4. As stated above, the notes taken from the research process have been documented on the OneNote workbook.
 
 **Plans:**
-
+Next week I would like to begin some targeted experimentation to test if we can exercise the benefits of In-Memory storage (or In-Memory Parallel Execution). Additionally, it would be nice to experiment with Automatic Big Table Caching.
 ***
 
 **Nic:**
