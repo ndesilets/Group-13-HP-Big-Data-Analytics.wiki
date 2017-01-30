@@ -21,8 +21,11 @@ The plans for next week are to hopefully get some early slides made for SGA and 
 ***
 
 **James:**
-**Problems:**
-
 **Progress:**
+This week we focused on trying to figure out what parameters and at what settings to try and start experimenting on. We are mostly focusing on memory management and degree of parallelism settings. Nate and Nic are focusing on memory management and how that affects the sga and pga. I am spending most of my time on the degree of parallelism but occasionally Nate contributes to this as well. 
+
+**Problems:**
+The primary problem I am facing with understanding the DOP is that oracle largely seems to suggest using the automatic mode for the DOP calculations. This is making it very difficult to find credible sources to help understand how the machine works under the hood. We want to understand specifically how the machine is deciding parallelism and to check if that determination is being made correctly. 
 
 **Plans:**
+The plan moving forward is to try and better nail down which parameters for the DOP we will be designing experiments for. 
