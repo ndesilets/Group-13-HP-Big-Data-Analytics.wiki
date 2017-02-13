@@ -18,10 +18,13 @@ My plans moving forward are to finish and test the test automation script and ru
 
 **Nic:**
 **Problems:**
+No significant problems for me personally, however as a group we ran into issues with previously ran tests where were getting some unexpected results (ex: enabling features to increase performance sometimes led to sharp unexpected decreases in performance or no improvements at all).
 
 **Progress:**
+This week I primarily worked with Nathaniel a little bit to help get the script working in some parts. I also refactored one of our tests (IMCS) to fit a newer more modular format to work with the updated testing script. As the team captain I also got the expo registration details sorted out. 
 
 **Plans:**
+I don't have any immediate plans as of this moment, however as a group our plan is to continue creating, performing, and analyzing tests using our test automation script.
 
 ***
 
