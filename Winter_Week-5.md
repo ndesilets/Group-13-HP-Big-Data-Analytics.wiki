@@ -25,7 +25,7 @@ No significant problems for me personally, however as a group we ran into issues
 This week I primarily worked with Nathaniel a little bit to help get the script working in some parts. I also refactored one of our tests (IMCS) to fit a newer more modular format to work with the updated testing script. As the team captain I also got the expo registration details sorted out. 
 
 **Plans:**
-I don't have any immediate plans as of this moment, however as a group our plan is to continue creating, performing, and analyzing tests using our test automation script.
+I don't have any immediate plans as of this moment, however as a group our plan is to continue creating, performing, and analyzing tests using our test automation script. After we look over the results of the IMCS test we will probably end up devising further tests to test both the IMCS and Big Table Cache concurrently (since they are designed to work in tandem with each other). Right now we are only testing them separately to help gauge their individual effects before we start looking at their combined effects. 
 
 ***
 
