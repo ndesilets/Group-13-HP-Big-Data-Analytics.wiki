@@ -17,6 +17,7 @@ My plans moving forward are to finish and test the test automation script and ru
 ***
 
 **Nic:**
+
 **Problems:**
 No significant problems for me personally, however as a group we ran into issues with previously ran tests where were getting some unexpected results (ex: enabling features to increase performance sometimes led to sharp unexpected decreases in performance or no improvements at all).
 
