@@ -30,8 +30,10 @@ I don't have any immediate plans as of this moment, however as a group our plan 
 ***
 
 **James:**
-**Problems:**
+**Problems:** The main problem we focused on this week is modulating the sql experiments. We are trying to create scripting that will allow users to run a series of experiments on a query using different starting parameters.
+The goal is to create a user interface that will let a user adjust the settings on these experiments. This week we spent a lot of time working through the logic of how this script will function.
 
-**Progress:**
 
-**Plans:**
+**Progress:** This week we split the script for the experiment into three scripts, one for each experiment. Also we split the parameter initialization into separate files so the different setups can be loaded independently. The idea being that each experiment can now be ran independent with any or all of the different initial settings.
+
+**Plans:** Looking forward the plans are most of the same. We still to finish modulating and implementing the experiments. Once we actually get these experiments running and gathering data then we can being analyzing the results. We are still a week or two off from this step but this is now in the foreseeable future.
