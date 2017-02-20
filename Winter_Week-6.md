@@ -19,11 +19,4 @@ Moving forward Nic and I will be helping Kirby and Andy prepare anything else th
 
 **Plans:**
 
-***
 
-**James:**
-**Problems:**
-
-**Progress:**
-
-**Plans:**
