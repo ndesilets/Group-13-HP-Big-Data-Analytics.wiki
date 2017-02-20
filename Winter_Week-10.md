@@ -14,11 +14,4 @@
 
 **Plans:**
 
-***
 
-**James:**
-**Problems:**
-
-**Progress:**
-
-**Plans:**
