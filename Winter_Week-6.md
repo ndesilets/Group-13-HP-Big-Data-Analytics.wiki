@@ -14,9 +14,11 @@ Moving forward Nic and I will be helping Kirby and Andy prepare anything else th
 
 **Nic:**
 **Problems:**
+We had some issues with our script where the column store did not finish completing before any other scripts were ran.
 
 **Progress:**
+This week we were mainly focused on completing the IMCS test and making sure that the column store was being populated before the IMCS tests were ran.
 
 **Plans:**
-
+Our plan is to get the IMCS test finalized over the weekend, and then from there we can focus on creating some more slides. We are nearing the end of the critical point of our project and so really we just need to finalize everything (mainly presentation details). I'm going to focus on vector processing for slides.
 
