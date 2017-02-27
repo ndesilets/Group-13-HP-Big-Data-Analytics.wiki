@@ -8,9 +8,9 @@
 ***
 
 **Nic:**
-**Problems:**
 
-**Progress:**
+**Problems:** We initially had some problems with getting our final test to run properly which was testing performance with Statement Queueing on and off. The short of it was statements were not getting queued which resulted in an extremely high system load and DOP downgrades. These issues got resolved though and we were able to continue with finishing our last test to wrap up the presentation.
 
-**Plans:**
+**Progress:** This week was primarily finishing up all of our experimentation and helping with creating some more slides for our clients' presentation on the 27th. Our last test with Statement Queueing has shown that it is a good idea to queue statements if there are many queries competing for system resources. If Statement Queueing is not enabled, Oracle database will attempt to run as many queries as possible given the available resources which results in severe downgrades in parallel performance. When Statement Queueing is enabled, queued queries will instead wait until they can get its desired resources to run as quickly as possible. Despite having to wait for resources it is still much faster to wait than to try to execute queries with relatively few resources.
 
+**Plans:** Up next is shifting our focus from helping to finalize the presentation to revising our documentation from the previous term.
