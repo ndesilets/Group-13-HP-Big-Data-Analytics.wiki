@@ -1,7 +1,11 @@
 **Nathaniel:**
+This week we I wrapped up the IMCS slides that I was putting together, as well as two graphs that detail the observed compression of each of our four tables at the various compression levels. After successfully getting data out of each of our five experiments, we are directing our efforts towards working through our documentation and preparing a progress report that details what the two of us have done since the end of fall term.
+ 
 **Problems:**
+The only problem that we ran into this week was in getting the statement queuing experiment to run correctly. There was some confusion on exactly what to modify within the design document, after reading through it there were only a handful of modifications that were needed.
 
 **Progress:**
+The revisions that were made on the Design Document were sent to Jon Dodge towards the end of the working meeting that Nic and I had Wednesday, this should take care of the revisions that we needed to do for our fall documentation.
 
 **Plans:**
 
