@@ -1,5 +1,5 @@
 ### Quick Links:
-* [Fall-Week 3](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Fall_Week 3)
+* [Fall-Week 3](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Fall_Week%203)
 * [Fall-Week 4](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Fall_Week 4)
 * [Fall-Week 5](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Fall_Week 5)
 * [Fall-Week 6](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Fall_Week 6)
