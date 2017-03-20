@@ -13,9 +13,11 @@ Moving forward, I need to make sure I have a solid dataset prepared by Wednesday
 ***
 
 **Nic:**
-**Problems:**
-
 **Progress:**
+With the presentation over with and bulk of our research done, we decided to keep on researching more aspects of the database that could further improve data performance for our clients' nightly jobs. Since the tables involved are very large and thus have very large indexes, it takes a while to insert new records into the database (part of the reason is maintaining these indexes). Two of the key areas that we are going to focus on now are partitioning and indexing in the context of bulk inserts (from nightly jobs) on very large tables. 
+
+**Problems:**
+The main problem that we are focusing on now is how to alleviate performance problems associated with bulk inserts on very large indexed tables.
 
 **Plans:**
-
+My plan is to research database partitioning and try to figure out an optimal way to partition the data. Right now the debate is partition by date and subpartition by device id and vice versa. 
