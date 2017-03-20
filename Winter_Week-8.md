@@ -16,7 +16,10 @@ The revisions that were made on the Design Document were sent to Jon Dodge towar
 
 **Nic:**
 **Problems:**
+No problems this week.
 
 **Progress:**
+Our clients had given their presentation at HOTSOS and it went well. We did not meet this week with our clients and so not much progress was made since we more or less had this week "off." Nathan and I had met to finish up working on our document revisions now that we had time to focus on that.
 
 **Plans:**
+Finish up documentation revisions.
