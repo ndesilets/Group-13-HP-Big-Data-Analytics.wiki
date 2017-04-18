@@ -12,17 +12,12 @@ Going forward, I plan on altering the resource monitoring loop and completing th
 ***
 
 **Nic:**
+
 **Problems:**
+I do not recall running into any significant issues this week. 
 
 **Progress:**
+Nathan has been doing most of the work involving the script to test our experiments. I started to look into clustering to cluster related blocks of data together on disk. There are options to cluster based on columns or join conditions. Additionally blocks can be clustered linearly with each other or interleaved in a zig-zag type order. However, I feel like that would add too many dimensions to our test script and potentially go beyond our scope, especially since we only have a couple weeks left for "development" until the code freeze before expo.
 
 **Plans:**
-
-***
-
-**James:**
-**Problems:**
-
-**Progress:**
-
-**Plans:**
+We have our testing plan (what we're testing) more or less complete, now we just need to focus on the monitoring script so that we can gather the relevant data that we need to evaluate the performance of our options.
