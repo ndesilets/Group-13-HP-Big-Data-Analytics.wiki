@@ -13,12 +13,3 @@
 **Progress:**
 
 **Plans:**
-
-***
-
-**James:**
-**Problems:**
-
-**Progress:**
-
-**Plans:**
