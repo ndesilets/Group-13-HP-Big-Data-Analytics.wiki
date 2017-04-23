@@ -19,11 +19,3 @@ Moving forward I plan on finishing the indexing and partitioning experiments Nic
 
 **Plans:**
 
-***
-
-**James:**
-**Problems:**
-
-**Progress:**
-
-**Plans:**
