@@ -13,9 +13,12 @@ Moving forward I plan on finishing the indexing and partitioning experiments Nic
 ***
 
 **Nic:**
+
 **Problems:**
+No big issues during this week other than fixing a small mistake I made in one of the subpartitioning schemes. Originally I had a table partitioned by device id and then subpartitioned by date using hash buckets which didn't make sense. I fixed this so that the dates were subpartitioned into a predefined list of days spanning from the oldest timestamp to newest timestamp. This should be a much more effective partitioning scheme. 
 
 **Progress:**
+Aside from fixing one of the partitioning schemes, we mainly just worked on the poster this week to clean some areas of it. The introduction of the poster was a little verbose so we tried to shorten it down some. We also sent the poster to our clients for feedback. 
 
 **Plans:**
-
+Plans for next week are to start working on a simple web app that we can use at Expo to help visualize some of our experiments. Also we still need to get a picture for our expo poster and finalize the poster before 4/28.
