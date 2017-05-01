@@ -16,8 +16,12 @@ Going forward I need to confirm there were no issues with any of the tests which
 ***
 
 **Nic:**
+
 **Problems:**
+No significant problems this week. 
 
 **Progress:**
+Started working on a web based visualization tool that serves as an extension to our poster for our Expo presentation. It's something that is outside the scope of our project but would be nice to have. The idea is that we can use it to further elaborate on the experiments that are mentioned on our poster. For each test there will be a description that briefly describes the experiment and also any associated graphs to help visualize the results.
 
 **Plans:**
+In our next meeting with our clients we will hopefully have some time to go over what information and graphs we want to show for each test. Once those aspects are decided it should not take long to get the web app completed.
