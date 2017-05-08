@@ -13,9 +13,12 @@ Moving forward, Nic and I plan on putting together a simple web application that
 ***
 
 **Nic:**
+
 **Problems:**
+No significant problems for me other than I got a little busy during the week and was not able to devote much time towards the Expo web app.
 
 **Progress:**
+On Monday we met to discuss how we should present our project at Expo and came up with ways to visualize our project by using Legos to demonstrate parallelism, table structure, etc. Aside from that, our project was more or less completed at this point.
 
 **Plans:**
-
+Moving forward my primary goal is to work on the Expo web app.
