@@ -13,9 +13,11 @@ Friday is expo, the plan are to be ready and properly represent ourselves and th
 
 **Nic:**
 
-**Problems:**
-
-
 **Progress:**
+We finished up the expo app earlier in week by filling out the details of our experiments. Then Expo happened on Friday.
+
+**Problems:**
+None.
 
 **Plans:**
+None after expo.
