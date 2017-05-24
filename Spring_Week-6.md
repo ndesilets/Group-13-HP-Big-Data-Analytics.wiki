@@ -11,10 +11,14 @@ Moving forward, Nic and I will be finalizing the expo app and further preparing 
 ***
 
 **Nic:**
-**Problems:**
 
 **Progress:**
+This week we primarily just focused on getting ready for expo, part of that was coming up with pitches for various audiences.
+
+**Problems:**
+Coming up with pitches to describe our project to less technical audiences was challenging. 
 
 **Plans:**
+We needed to start finishing up the expo app that we would use as a poster extension.
 
 ***
