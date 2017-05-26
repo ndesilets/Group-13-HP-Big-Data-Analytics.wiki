@@ -34,5 +34,3 @@
 * [Spring-Week 6](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week%206)
 * [Spring-Week 7](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week%207)
 * [Spring-Week 8](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week%208)
-* [Spring-Week 9](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week%209)
-* [Spring-Week 10](https://github.com/ndesilets/Group-13-HP-Big-Data-Analytics/wiki/Spring_Week%2010)
