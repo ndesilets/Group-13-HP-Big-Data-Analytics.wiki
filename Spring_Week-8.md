@@ -40,8 +40,34 @@ Based on the last experiments we worked on, Indexing and Partitioning, there cou
 ***
 
 **Nic:**
-**Problems:**
 
-**Progress:**
+**Progress**
+Expo went well for us and we had finished our project objectives beforehand.
 
-**Plans:**
+**Problems**
+No significant issues. 
+
+**Plan**
+Survive the rest of the term.
+
+* If you were to redo the project from Fall term, what would you tell yourself?
+When I first started the project I was taking notes with Google Docs during our client meetings. If I had to do it over again I would definitely use OneNote as far as notes and research goes. My notes on Google Docs weren't well organized and I had a separate document for eaching meeting which made going through all my notes a pain. Later on we switched to OneNote exclusively for our research and that worked out really well for us. Other than that I can't really think of anything that I could have told myself at the start to make the project easier because there were a lot of unknowns early on (e.g. what we would actually be researching, it was a learning process for all of us). 
+
+* What's the biggest skill you've learned?
+When I first started this project, the idea of learning Oracle database seemed daunting since I didn't really know much about relational database management systems aside from basic setup and usage (setting up MySQL, basic queries). However, from just persistently researching and asking questions when needed for guidance we all learned a lot as we progressed through the project. More specifically, my mentors had taught me a lot about how Oracle database works (the architecture of it, how all the caches work, disk I/O, what actually happens when a query runs, different types of sorts/joins, etc.) but a lot of the concepts from Oracle database also apply to other RDMSs as well. 
+
+* What skills do you see yourself using in the future?
+Before when I worked with databases in the context of an application I always treated databases as a black box that I send queries to and it returns data back to me. Now that I have a better understanding of the internal workings of a RDMS, I can use this knowledge going forward to use databases more effectively (how to diagnose slow performance, performance tuning, writing better queries, and so on).
+
+* What did you like about the project, and what did you not?
+I liked working with and exploring the internals of Oracle database/databases in general. The one downside of this is while Oracle database itself is pretty nice, the licensing is prohibitively expensive unless you're a company pulling in some decent revenue. So it was cool learning Oracle database but it sucks knowing you can't use it and it's cool features for personal projects unless you're willing to pay the average yearly salary several times over. I also feel that the documentation from Fall term did not really go with our project at all especially since we weren't even sure what we would be researching at the time.
+
+* What did you learn from your teammates?
+This group project was different from ones that I've been involved with in the past in that it was a year long and was a real project. Despite losing one member due to lack of participation, we were still able to pull through successfully and achieve the goals laid out by our clients. A large part of our success was Nathaniel being a proactive team member and a hard worker. We both learned from each other as we took on research topics individually and shared our findings. One thing I learned is if a team is short on members, you can still pull through if you trust your team and if everyone puts in effort.
+
+* If you were the client for this project, would you be satisfied with the work done?
+I would say so. We started off not knowing much at all about databases and were able to learn a lot about Oracle database throughout the project. Ultimately we were able to increase query performance by at least 4x, and increased overall system utilization (very little was being used before) compared to our baseline configuration.
+
+* If your project were to be continued next year, what do you think needs to be worked on?
+Some more topics that could be addressed are: bitmap indexing, attribute clustering, schema design, and other techniques that are related to increasing
+
